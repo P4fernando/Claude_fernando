@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "message": "ok",
+  "data": {
+    "id": "usr_sanitized_0001",
+    "name": "Usuario Sandbox",
+    "email": "sandbox@example.com"
+  }
+}
