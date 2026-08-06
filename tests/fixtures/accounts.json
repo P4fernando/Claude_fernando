@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "message": "ok",
+  "data": [
+    { "id": "acc_sanitized_0001", "name": "Rede Pedra Branca - Sandbox" }
+  ]
+}

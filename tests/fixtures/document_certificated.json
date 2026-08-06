@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "message": "ok",
+  "data": {
+    "id": "doc_sanitized_0001",
+    "status": "certificated",
+    "name": "documento-teste.pdf",
+    "artifacts": {
+      "original": { "available": true },
+      "certificated": { "available": true },
+      "bundle": { "available": true }
+    }
+  }
+}

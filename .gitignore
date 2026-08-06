@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# env - NEVER commit secrets
+.env
+.env.local
+.env.*.local
+
+# evidencias de smoke test (podem conter IDs/dados sanitizados, mas mantemos fora do git por padrao)
+evidence/*.json
+!evidence/.gitkeep
+
+# misc
+.DS_Store
+*.log
+npm-debug.log*
+.vercel
+coverage/
+tsconfig.tsbuildinfo
